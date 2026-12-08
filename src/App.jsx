@@ -4,7 +4,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css'
 import ScrollToTop from './components/ScrollToTop.jsx';
 import Header from './components/Header.jsx';
-import SocialBar from './components/SocialMediabar.jsx';
 import Footer from './components/Footer.jsx';
 import SiteVisit from './components/SiteVisit.jsx';
 import Home from './pages/Home.jsx';
@@ -31,7 +30,7 @@ function App() {
         
           <Header />
            
-          <SocialBar/>
+          
 
           
           

@@ -213,19 +213,19 @@ const Footer = () => {
               </div>
 
               <a
-                href="tel:+917799753333"
+                href="tel:+919441930929"
                 className="flex items-center gap-3 text-[15px] text-white transition hover:text-[#FBBD23] !no-underline"
               >
                 <Phone size={19} className="shrink-0 text-[#FBBD23]" />
-                +91 94419 30929
+                +91 94419 30929  +91 63036 99357
               </a>
 
               <a
-                href="mailto:bhoomatha@gmail.com"
+                href="mailto:khadarbhoomatha@gmail.com"
                 className="flex items-center gap-3 text-[15px] text-white transition hover:text-[#FBBD23] !no-underline"
               >
                 <Mail size={19} className="shrink-0 text-[#FBBD23]" />
-                bhoomatha@gmail.com
+                khadarbhoomatha@gmail.com
               </a>
 
             </div>

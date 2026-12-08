@@ -105,21 +105,55 @@ const CMRGoldFieldsHighlights = () => {
     });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
+  
+const handleSubmit = (e) => {
+  e.preventDefault();
 
-    // Connect your backend/API here
-    console.log("Enquiry Details:", formData);
-    alert("Thank you! Your enquiry has been submitted.");
+  if (!/^[0-9+ ]{10,15}$/.test(formData.phone)) {
+    alert("Please enter a valid phone number.");
+    return;
+  }
 
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      date: "",
-      service: "Site Visit",
-      message: "",
-    });
+  const message = `
+Hello khadar Bhoomatha,
+
+New CMR Gold Fields Enquiry
+
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Date of Visit: ${formData.date || "Not specified"}
+Interested In: ${formData.service}
+Message: ${formData.message || "No message"}
+
+Please contact this customer.
+
+Thank you.
+  `;
+
+  const encodedMessage = encodeURIComponent(message);
+
+  const whatsappNumbers = [
+    "919441930929",
+    "916303699357",
+  ];
+
+  whatsappNumbers.forEach((number) => {
+    window.open(
+      `https://wa.me/${number}?text=${encodedMessage}`,
+      "_blank"
+    );
+  });
+
+  setFormData({
+    name: "",
+    email: "",
+    phone: "",
+    date: "",
+    service: "Site Visit",
+    message: "",
+  });
+
   };
 
   return (
@@ -130,7 +164,7 @@ const CMRGoldFieldsHighlights = () => {
         <div className="mx-auto max-w-[1450px]">
 
           <div className="mb-12 text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-[#82bd40]">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-[#FBBD23]">
               CMR Gold Fields
             </p>
 
@@ -138,7 +172,7 @@ const CMRGoldFieldsHighlights = () => {
               Project Highlights
             </h2>
 
-            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-[#82bd40]" />
+            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-[#FBBD23]" />
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
               Enjoy excellent connectivity to major destinations,
@@ -180,7 +214,7 @@ const CMRGoldFieldsHighlights = () => {
         <div className="mx-auto max-w-[1450px]">
 
           <div className="mb-12 text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-[#82bd40]">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[3px] text-[#FBBD23]">
               We're Here to Help
             </p>
 
@@ -188,7 +222,7 @@ const CMRGoldFieldsHighlights = () => {
               Have Questions About CMR Gold Fields?
             </h2>
 
-            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-[#82bd40]" />
+            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-[#FBBD23]" />
           </div>
 
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-14">
@@ -382,7 +416,7 @@ const CMRGoldFieldsHighlights = () => {
                 {/* SUBMIT */}
                 <button
                   type="submit"
-                  className="flex w-full items-center justify-center gap-3 rounded-lg bg-[#07377f] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#82bd40]"
+                  className="flex w-full items-center justify-center gap-3 rounded-lg bg-[#053279] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#FBBD23]"
                 >
                   Submit Enquiry
                   <Send size={18} />

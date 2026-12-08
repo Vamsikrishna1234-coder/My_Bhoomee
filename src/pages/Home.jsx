@@ -1,6 +1,7 @@
 import React from "react";
 import HeroSection from "../components/Herosection";
 import Abouthome from "../components/Aboutk";
+import WhoWeAre from "../components/WhoWeAre";
 import AboutSection from "../components/About";
 import OngoingProjects from "../components/OngoingProjects";
 import Milestones from "../components/Milestones";
@@ -20,6 +21,7 @@ const Home = () => {
     <main>                           
         <HeroSection />   
         <Abouthome />
+        <WhoWeAre />
         <AboutSection />
         <OngoingProjects />
         <Milestones />

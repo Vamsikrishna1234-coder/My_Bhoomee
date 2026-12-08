@@ -5,8 +5,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import img3 from "../assets/images/manduva/kerala manduva2.jpg";
 import img4 from "../assets/images/manduva/kerala manduva3.jpg";
-import img5 from "../assets/images/glassvilla/glass villa1.png";
-import img6 from "../assets/images/glassvilla/glass villa2.jpg";
+import img5 from "../assets/images/nature-valley/glass villa1.png";
+import img6 from "../assets/images/nature-valley/glass villa1.png";
 
 const sets = [
   [ img3],

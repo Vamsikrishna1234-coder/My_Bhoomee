@@ -60,7 +60,7 @@ const Header = () => {
 
             {/* EMAIL */}
             <a
-              href="mailto:khadarbhoomatha@
+              href="mailto:khadarbhoomatha@gmail.com
               gmail.com"
               className="flex items-center gap-4 text-white !no-underline text-[16px] md:text-[18px]"
             >
@@ -167,35 +167,43 @@ const Header = () => {
               
               <div className="hidden lg:flex flex-col items-center justify-center min-w-[360px]">
 
-                {/* PHONE NUMBER */}
+                {/* PHONE NUMBERS */}
                 <a
                   href="tel:+919441930929"
                   className="flex items-center gap-3 text-black !no-underline font-semibold text-[18px] mb-4"
                 >
                   <Phone size={15} fill="black" />
                   <span>+91 94419 30929</span>
+                  <span>+91 63036 99357</span>
                 </a>
 
-                {/* MATCHING ANIMATED BUTTONS */}
+                {/* WHATSAPP BUTTONS */}
                 <div className="flex items-center gap-4 w-full">
 
-                  <Link
-                    to="/contact"
+                  {/* BOOK NOW */}
+                  <a
+                    href="https://wa.me/919441930929?text=Hello%2C%20I%20am%20interested%20in%20booking%20a%20property.%20Please%20share%20the%20details."
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="premium-cta"
                   >
                     <span>Book Now</span>
                     <span className="cta-arrow">↗</span>
-                  </Link>
+                  </a>
 
-                  <Link
-                    to="/contact"
+                  {/* SITE VISIT */}
+                  <a
+                    href="https://wa.me/916303699357?text=Hello%2C%20I%20would%20like%20to%20schedule%20a%20site%20visit.%20Please%20share%20the%20details."
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="premium-cta"
                   >
                     <span>Site Visit</span>
                     <span className="cta-arrow">↗</span>
-                  </Link>
+                  </a>
 
                 </div>
+
 
                 <style>{`
                   .premium-cta {

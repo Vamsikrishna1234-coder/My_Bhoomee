@@ -33,15 +33,40 @@ export default function LeadEnquiry({
     try {
       setLoading(true);
 
+      const message = `
+Hello Khadar Bhoomatha ,
+
+I am interested in your property.
+
+Customer Details:
+-------------------------
+Name: ${formData.name}
+Mobile: +91 ${formData.phone}
+Email: ${formData.email || "Not provided"}
+Interested Property: ${formData.property}
+-------------------------
+
+Please contact me with more details.
+
+Thank you.
+      `;
+
+      const whatsappURL = `https://wa.me/919441930929?text=${encodeURIComponent(
+        message
+      )}`;
+
+      // Open WhatsApp
+      window.open(whatsappURL, "_blank");
+
+      // Optional callback if provided
       if (onSubmit) {
         await onSubmit(formData);
-      } else {
-        console.log("Enquiry:", formData);
       }
 
       setSubmitted(true);
+
     } catch (error) {
-      alert("Unable to submit your enquiry. Please try again.");
+      alert("Unable to process your enquiry. Please try again.");
     } finally {
       setLoading(false);
     }
@@ -105,7 +130,8 @@ export default function LeadEnquiry({
                   </h3>
 
                   <p className="text-gray-500 mt-2 text-sm">
-                    Your enquiry has been submitted successfully.
+                    Your enquiry details are ready in WhatsApp.
+                    Please click Send to share your enquiry with us.
                   </p>
 
                   <button
@@ -240,6 +266,7 @@ export default function LeadEnquiry({
         </div>
       </div>
 
+      {/* Animation */}
       <style>{`
         .lead-form {
           animation: leadFormEnter 0.9s ease-out both;

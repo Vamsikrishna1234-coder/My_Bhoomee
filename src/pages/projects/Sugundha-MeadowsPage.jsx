@@ -1,28 +1,35 @@
 import React from "react";
-import Banner from "../../assets/images/home5.jpg"
 import SugundhaMeadows from "../../components/Sugundha-Meadows";
-
+import ProjectFeatures from "../../components/SugM-direct";
+import SugundhaFaq from "../../components/SugM-faq";
+import ProjectGallery from "../../components/SugM-Gallery";
+import OngoingProjects from "../../components/OngoingProjects";
 
 const SugundhaMeadowsPage = () => {
   return (
     <>
-      {/* ================= HERO SECTION ================= */}
-      <section className="relative w-full h-[70vh] flex items-center justify-center">
+      {/* ================= HERO VIDEO SECTION ================= */}
+      <section className="relative w-full h-[80vh] min-h-[400px] overflow-hidden flex items-center justify-center">
 
-        {/* Background Image */}
-        <img
-          src={Banner}
-          alt="Glass Villa Banner"
+        {/* Background Video */}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
           className="absolute inset-0 w-full h-full object-cover"
-        />
+        >
+          <source src="../src/assets/videos/home animation.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/15" />
+        <div className="absolute inset-0 bg-black/30" />
 
-        {/* Text */}
-        <div className="relative text-center px-6">
-          <h1 className="text-white text-5xl lg:text-6xl font-bold">
-            Luxury Glass Villa
+        {/* Heading */}
+        <div className="relative z-10 text-center px-6">
+          <h1 className="text-white text-4xl sm:text-5xl lg:text-6xl font-bold">
+            Sugundha Meadows
           </h1>
         </div>
 
@@ -30,6 +37,18 @@ const SugundhaMeadowsPage = () => {
 
       {/* ================= FULL SUGUNDHA MEADOWS CONTENT ================= */}
       <SugundhaMeadows />
+
+      {/* ================= FEATURES SECTION ================= */}
+      <ProjectFeatures />
+
+      {/* ================= FAQ SECTION ================= */}
+      <SugundhaFaq />
+
+      {/* ================= GALLERY SECTION ================= */}
+      <ProjectGallery />
+
+      {/* ================= ONGOING PROJECTS SECTION ================= */}
+      <OngoingProjects />
     </>
   );
 };

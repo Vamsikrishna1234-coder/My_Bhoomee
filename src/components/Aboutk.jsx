@@ -8,7 +8,7 @@ import {
   Award
 } from "lucide-react";
 
-import khadarImage from "../assets/images/testimonials/test-2.jpeg";
+import khadarImage from "../assets/images/khadar img.png";
 
 const About = () => {
   return (
@@ -74,7 +74,7 @@ const About = () => {
             <div className="
               absolute inset-0
               bg-gradient-to-t
-              from-[#031D49]/95
+              from-[#031D49]/75
               via-[#031D49]/10
               to-transparent
             " />

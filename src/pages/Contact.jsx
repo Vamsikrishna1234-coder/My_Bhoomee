@@ -91,8 +91,8 @@ Service: ${formData.service}`
     {
       icon: Phone,
       title: "Phone Number",
-      detail: "+91 94419 30929 - Shaik Khadar",
-      secondDetail: "+91 9949922225",
+      detail: "+91 94419 30929 - SHAIK ABDHUL KHADAR",
+      secondDetail: "+91 63036 99357 - ISHAQ MADINA",
       link: "tel:+919441930929",
       linkText: "Call Us",
     },

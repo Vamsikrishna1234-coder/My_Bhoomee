@@ -67,17 +67,7 @@ const projects = [
     acres: "65",
     description: "Premium office spaces for global enterprises",
   },
-  {
-    id: 8,
-    name: "Housing Project",
-    location: "Kadiri",
-    category: "Upcoming",
-    image: "src/assets/images/Kadiri up.png",
-    slug: "/projects/kadiri",
-    upcoming: true,
-    acres: "30",
-    description: "Integrated township with retail and residential spaces",
-  },
+  
 ];
 
 

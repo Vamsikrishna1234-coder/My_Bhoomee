@@ -106,7 +106,7 @@ const AboutBhoomatha = ({
               {/* CTA */}
               <a
                 href={buttonLink}
-                className="inline-flex items-center gap-5 mt-9 px-7 py-3.5 rounded-full bg-[#053279] text-white font-semibold text-sm md:text-base shadow-md hover:bg-[#FBBD23] hover:text-[#053279] hover:shadow-xl transition-all duration-300 group"
+                className="inline-flex items-center gap-5 mt-9 px-7 py-3.5 rounded-full bg-[#053279] text-white font-semibold text-sm md:text-base shadow-md hover:bg-[#FBBD23] hover:text-[#053279] hover:shadow-xl !no-underline transition-all duration-300 group"
               >
                 Why Choose Bhoomatha Group
 

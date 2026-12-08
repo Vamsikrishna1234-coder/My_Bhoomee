@@ -1,5 +1,5 @@
 import React from "react";
-import PurnaSai from "../../components/Purna-Sai";
+
 
 // Hero Image (make sure this file exists)
 import Banner from "../../assets/images/bali housebanner.jpg";
@@ -11,11 +11,16 @@ const PurnaSaiPage = () => {
       <section className="relative w-full h-[90vh] flex items-center justify-center">
 
         {/* Background Image */}
-        <img
-          src={Banner}
-          alt="Purna Sai Banner"
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
           className="absolute inset-0 w-full h-full object-cover"
-        />
+        >
+          <source src="../src/assets/videos/home animation.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
         {/* Dark Overlay */}
         <div className="absolute inset-0 bg-black/15"></div>
@@ -30,8 +35,7 @@ const PurnaSaiPage = () => {
       </section>
 
 
-      {/* ================= FULL PURNA SAI CONTENT ================= */}
-      <PurnaSai />
+      
     </>
   );
 };

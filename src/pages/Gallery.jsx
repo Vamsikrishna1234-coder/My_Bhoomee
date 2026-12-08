@@ -1,10 +1,10 @@
 import React, { useState } from "react";
 
 
-import Glass1 from "../assets/images/glassvilla/glass villa.jpg"
-import Glass2 from "../assets/images/glassvilla/glass villa1.png"
-import Glass3 from "../assets/images/glassvilla/glass villa2.jpg"
-import Glass4 from "../assets/images/glassvilla/glass villa2.jpg"
+import Glass1 from "../assets/images/nature-valley/glass villa1.png"
+import Glass2 from "../assets/images/nature-valley/glass villa1.png"
+import Glass3 from "../assets/images/nature-valley/glass villa1.png"
+import Glass4 from "../assets/images/nature-valley/glass villa1.png"
 import Bali1 from "../assets/images/bali/bali img1.jpeg"
 import Bali2 from "../assets/images/bali/bali img2.jpeg"
 import Bali3 from "../assets/images/bali/bali img3.jpeg"
