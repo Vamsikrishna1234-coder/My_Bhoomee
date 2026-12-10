@@ -1,7 +1,7 @@
 
 import React from "react";
 import img1 from "../assets/images/vision.jpg";
-import img2 from "../assets/images/mission.jpg";
+import img2 from "../assets/images/Mission.jpg";
 import img3 from "../assets/images/values.jpg";
 
 const VisionMission = () => {
