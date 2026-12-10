@@ -12,6 +12,8 @@ import {
   Youtube,
 } from "lucide-react";
 
+import footerlogo from "../assets/images/bhoomatha logoH.png";
+
 const Footer = () => {
   const quickLinks = [
     ["Home", "#home"],
@@ -30,11 +32,11 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: Facebook, url: "#", label: "Facebook" },
-    { icon: Twitter, url: "#", label: "Twitter" },
-    { icon: Linkedin, url: "#", label: "LinkedIn" },
-    { icon: Instagram, url: "#", label: "Instagram" },
-    { icon: Youtube, url: "#", label: "YouTube" },
+    { icon: Facebook, url: "https://www.facebook.com/share/1AEW3J7STf/", target: "_blank", label: "Facebook" },
+    { icon: Twitter, url: "#", target: "_blank", label: "Twitter" },
+    { icon: Linkedin, url: "https://www.linkedin.com/in/khadar-bhoomatha-78203135a", target: "_blank", label: "LinkedIn" },
+    { icon: Instagram, url: "#", target: "_blank", label: "Instagram" },
+    { icon: Youtube, url: "#", target: "_blank", label: "YouTube" },
   ];
 
   return (
@@ -58,20 +60,14 @@ const Footer = () => {
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
 
             <a
-              href="tel:+917799753333"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#053279] px-7 py-3 text-sm font-bold text-white transition hover:bg-[#03245A] hover:shadow-lg"
+              href="tel:+91 94419 30929"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#053279] !no-underline px-7 py-3 text-sm font-bold text-white transition hover:bg-[#03245A] hover:shadow-lg"
             >
               <Phone size={19} />
               Get in Touch
             </a>
 
-            <a
-              href="#contact"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FBBD23] px-7 py-3 text-sm font-bold text-black transition hover:bg-yellow-400 hover:shadow-lg"
-            >
-              <CalendarDays size={19} />
-              Schedule Consultation
-            </a>
+            
 
           </div>
 
@@ -120,7 +116,7 @@ const Footer = () => {
             {/* Replace with your actual logo path */}
             <a href="/" className="mb-6 inline-block">
               <img
-                src="src/assets/images/bhoomatha logoH.png"
+                src={footerlogo}
                 alt="Bhoomatha Group"
                 className="h-auto w-[250px] max-w-full bg-white object-contain p-2"
               />
@@ -248,7 +244,7 @@ const Footer = () => {
             Developed by
             
             <span className="text-[9px] font-bold uppercase leading-tight">
-              Bhoomatha Group
+              VW SOLUTIONS
             </span>
           </p>
 

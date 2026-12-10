@@ -2,6 +2,14 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import img1 from "../assets/images/SVN.webp";
+import img2 from "../assets/images/NatureV.jpeg";
+import img3 from "../assets/images/CMR GOLD.webp";
+import img4 from "../assets/images/Sugandha.webp";
+import img5 from "../assets/images/Purnasai.webp";
+import img6 from "../assets/images/Apuram up.png";
+import img7 from "../assets/images/Bpalem up.png";
+import img8 from "../assets/images/vemulavalasa up.png";
 
 
 const projects = [
@@ -10,7 +18,7 @@ const projects = [
     name: "SVN",
     location: "Vizianagaram - Tatipudi",
     category: "Other",
-    image: "src/assets/images/SVN.webp",
+    image: img1,
     slug: "/projects/SVN-SwapnlokPage",
   },
   {
@@ -18,7 +26,7 @@ const projects = [
     name: "Nature Valley",
     location: "Srikakulam - Ranastalam",
     category: "Other",
-    image: "src/assets/images/NatureV.jpeg",
+    image: img2,
     slug: "/projects/Nature-ValleyPage",
   },
   {
@@ -26,7 +34,7 @@ const projects = [
     name: "CMR Goldfields",
     location: "Visakhapatnam - Ravada",
     category: "Other",
-    image: "src/assets/images/CMR GOLD.webp",
+    image: img3,
     slug: "/projects/CMR-GoldfieldsPage",
   },
   {
@@ -34,7 +42,7 @@ const projects = [
     name: "Sugundha Meadows",
     location: "Bobbili",
     category: "Other",
-    image: "src/assets/images/Sugandha.webp",
+    image: img4,
     slug: "/projects/Sugandha-MeadowsPage",
   },
   {
@@ -42,7 +50,7 @@ const projects = [
     name: "Purna Sai",
     location: "Visakhapatnam - Maddi Village",
     category: "Township",
-    image: "src/assets/images/Purnasai.webp",
+    image: img5,
     slug: "/projects/Purna-SaiPage",
   },
   {
@@ -50,7 +58,7 @@ const projects = [
     name: "Anadapuram Venture",
     location: "Anandapuram",
     category: "Upcoming",
-    image: "src/assets/images/Apuram up.png",
+    image: img6,
     slug: "/projects/anadapuram",
     upcoming: true,
     acres: "130",
@@ -61,12 +69,23 @@ const projects = [
     name: "Boyapalem Construction",
     location: "Boyapalem",
     category: "Upcoming",
-    image: "src/assets/images/Bpalem up.png",
+    image: img7,
     slug: "/projects/boyapalem",
     upcoming: true,
-    acres: "65",
-    description: "Premium office spaces for global enterprises",
+    // acres: "65",
+    description: "Luxury Villas Premium Office Spaces for Global Enterprises",
   },
+  {
+    id: 8,
+    name: "Vemulavalasa",
+    location: "Anandapuram",
+    category: "Upcoming",
+    image: img8,
+    slug: "/projects/vemulavalasa",
+    upcoming: true,
+    // acres: "80",
+    description: "Luxury High Rise Apartments & Villas",
+  }
   
 ];
 

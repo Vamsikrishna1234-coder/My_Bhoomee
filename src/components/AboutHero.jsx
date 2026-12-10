@@ -1,5 +1,6 @@
 
 import React from "react";
+import image from "../assets/images/bhoomatha house.webp";
 
 const AboutUs = () => {
   return (
@@ -9,7 +10,7 @@ const AboutUs = () => {
         {/* Left Side - Building Image */}
         <div className="h-[380px] w-full overflow-hidden sm:h-[500px] md:h-[600px] lg:h-[700px] xl:h-[805px]">
           <img
-            src="src/assets/images/bhoomatha house.webp"
+            src={image}
             alt="Bhoomatha Group Office Building"
             className="h-full w-full object-cover object-center"
           />

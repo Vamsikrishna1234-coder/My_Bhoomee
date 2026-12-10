@@ -10,15 +10,15 @@ import {
 
 // CMR Gold Fields Gallery Images
 const galleryImages = [
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-1.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-2.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-3.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-4.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-5.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-6.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-7.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-8.webp",
-  "https://admin.bhoomathagroup.com/images/projects/cmr-goldfields/gallery-9.webp",
+  "https://admin.bhoomathagroup.com/images/projects/19_6cgcl0uez_lauu19j4l.webp",
+  "https://admin.bhoomathagroup.com/images/projects/10_mzbkcdygn_ltrpqink9.webp",
+  "https://admin.bhoomathagroup.com/images/projects/20_eddgnusoc_m9459diqe.webp",
+  "https://admin.bhoomathagroup.com/images/projects/Untitled-8_k1f133u0g_6qw1qpdns.webp",
+  "https://admin.bhoomathagroup.com/images/projects/school_zgpk0027u_nrr8hpx68.webp",
+  "https://admin.bhoomathagroup.com/images/projects/unnamed_ml8e1otex_hwjajl506.webp",
+  "https://admin.bhoomathagroup.com/images/projects/Untitled-4_cbvaa5rbw_k13jhh4yv.webp",
+  "https://admin.bhoomathagroup.com/images/projects/Untitled-7_jzjx693k5_2heknmco2.webp",
+  "https://admin.bhoomathagroup.com/images/projects/Untitled-4_cbvaa5rbw_k13jhh4yv.webp",
 ];
 
 const INITIAL_IMAGES = 6;

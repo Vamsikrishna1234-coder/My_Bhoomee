@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css'
-import ScrollToTop from './components/ScrollToTop.jsx';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import SiteVisit from './components/SiteVisit.jsx';
@@ -25,7 +24,7 @@ function App() {
   return (
     <>
       <Router>
-        <ScrollToTop /> 
+         
 
         
           <Header />

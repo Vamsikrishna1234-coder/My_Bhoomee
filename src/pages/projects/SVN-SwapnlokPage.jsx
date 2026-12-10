@@ -15,7 +15,7 @@ const SVNSwapnlokPage = () => {
   return (
     <>
       {/* ================= HERO VIDEO SECTION ================= */}
-      <section className="relative w-full h-[85vh] overflow-hidden flex items-center justify-center">
+      <section className="relative w-full h-[80vh] overflow-hidden flex items-center justify-center">
 
         {/* Hero Background Video */}
         <video

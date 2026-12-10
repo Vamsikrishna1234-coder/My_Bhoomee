@@ -34,7 +34,7 @@ const HeroSection = () => {
           preload="auto"
         >
           <source
-            src="public/videos/bhoomatha vc.mp4"
+            src="../src/assets/videos/bhoomatha vc.mp4"
             type="video/mp4"
           />
         </video>

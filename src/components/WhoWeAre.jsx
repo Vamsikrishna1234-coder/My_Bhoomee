@@ -1,5 +1,6 @@
 
 import React from "react";
+import founderImage from "../assets/images/founder bh.jpg";
 
 const WhoWeAre = () => {
   return (
@@ -16,7 +17,7 @@ const WhoWeAre = () => {
           {/* Founder Image */}
           <div className="relative z-10 h-[430px] overflow-hidden rounded-tl-[90px] rounded-br-[90px] bg-gray-100 sm:h-[550px] lg:h-[600px]">
             <img
-              src="src/assets/images/founder bh.jpg"
+              src={founderImage}
               alt="Founder of Bhoomatha Group"
               className="h-full w-full object-cover object-center"
             />

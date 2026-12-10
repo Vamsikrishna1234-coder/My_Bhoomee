@@ -1,8 +1,8 @@
 
 import React, { useState } from "react";
+import image from "../assets/images/homepage bhoomatha.webp";
 
 export default function LeadEnquiry({
-  image = "../src/assets/images/homepage bhoomatha.webp",
   onSubmit,
 }) {
   const [formData, setFormData] = useState({
@@ -89,7 +89,6 @@ Thank you.
       <div className="relative z-10 w-full max-w-8xl mx-auto px-5 md:px-10 py-10">
 
         <div className="flex justify-end">
-
           {/* Enquiry Form */}
           <div className="lead-form w-full max-w-[580px] bg-white rounded-2xl shadow-2xl overflow-hidden">
 

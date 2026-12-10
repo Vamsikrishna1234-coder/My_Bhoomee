@@ -1,8 +1,8 @@
 
 import React, { useEffect, useRef, useState } from "react";
+import image from "../assets/images/unique img.png";
 
 const AboutBhoomatha = ({
-  image = "src/assets/images/unique img.png",
   buttonLink = "#projects",
 }) => {
   const sectionRef = useRef(null);

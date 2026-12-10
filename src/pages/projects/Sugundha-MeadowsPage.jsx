@@ -4,6 +4,7 @@ import ProjectFeatures from "../../components/SugM-direct";
 import SugundhaFaq from "../../components/SugM-faq";
 import ProjectGallery from "../../components/SugM-Gallery";
 import OngoingProjects from "../../components/OngoingProjects";
+import video1 from "../../assets/videos/home animation.mp4";
 
 const SugundhaMeadowsPage = () => {
   return (
@@ -19,7 +20,7 @@ const SugundhaMeadowsPage = () => {
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="../src/assets/videos/home animation.mp4" type="video/mp4" />
+          <source src={video1} type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 

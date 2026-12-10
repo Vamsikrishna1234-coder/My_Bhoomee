@@ -1,6 +1,9 @@
 
 import React from "react";
 import { CheckCircle2 } from "lucide-react";
+import img1 from "../assets/images/sugundha/sugundha-img1.webp";
+import img2 from "../assets/images/sugundha/sugundha-img2.webp";
+import img3 from "../assets/images/sugundha/sugundha-img3.webp";
 
 const SugundhaMeadows = () => {
   const highlights = [
@@ -56,7 +59,7 @@ const SugundhaMeadows = () => {
           {/* RIGHT IMAGE */}
           <div className="w-full h-[260px] sm:h-[350px] md:h-[620px] overflow-hidden rounded-lg">
             <img
-              src="../src/assets/images/sugundha/sugundha-img1.webp"
+              src={img1}
               alt="Sugandha Meadows Residential Project"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
             />
@@ -78,7 +81,7 @@ const SugundhaMeadows = () => {
 
             <div className="w-full h-[250px] sm:h-[350px] md:h-[640px] overflow-hidden rounded-lg">
               <img
-                src="../src/assets/images/sugundha/sugundha-img2.webp"
+                src={img2}
                 alt="Sugandha Meadows Lifestyle"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
@@ -86,7 +89,7 @@ const SugundhaMeadows = () => {
 
             <div className="w-full h-[250px] sm:h-[350px] md:h-[420px] overflow-hidden rounded-lg">
               <img
-                src="../src/assets/images/sugundha/sugundha-img3.webp"
+                src={img3}
                 alt="Sugandha Meadows Lifestyle Amenities"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />

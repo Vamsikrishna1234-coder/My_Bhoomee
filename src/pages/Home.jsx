@@ -29,7 +29,7 @@ const Home = () => {
         <Journey youtubeUrl="https://www.youtube.com/watch?v=wJYAwJKd9yE" />
         <Unique />
         <Homeform1 />
-        <Testimonials />
+        <Testimonials /> 
         
     </main>
   );

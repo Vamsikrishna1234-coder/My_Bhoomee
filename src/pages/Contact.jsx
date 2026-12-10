@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import {
   MapPin,
@@ -39,6 +40,7 @@ const ContactUs = () => {
     }));
   };
 
+  // ================= WHATSAPP FORM SUBMISSION =================
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -64,20 +66,29 @@ const ContactUs = () => {
 
     if (Object.keys(newErrors).length > 0) return;
 
-    const subject = encodeURIComponent(
-      `Website Enquiry - ${formData.service}`
-    );
+    const whatsappMessage = `
+Hello Bhoomatha Group,
 
-    const body = encodeURIComponent(
-      `Name: ${formData.name}
+I am interested in your project.
+
+Here are my enquiry details:
+
+Name: ${formData.name}
 Email: ${formData.email}
-Phone: ${formData.phone}
+Phone/WhatsApp: ${formData.phone}
 Date of Visit: ${formData.visitDate || "Not specified"}
-Service: ${formData.service}`
-    );
+Service: ${formData.service}
 
-    window.location.href =
-      `mailto:khadarbhoomatha@gmail.com?subject=${subject}&body=${body}`;
+Please contact me with more information.
+
+Thank you.
+    `.trim();
+
+    const whatsappURL = `https://wa.me/919441930929?text=${encodeURIComponent(
+      whatsappMessage
+    )}`;
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
   };
 
   const contactCards = [
@@ -110,12 +121,11 @@ Service: ${formData.service}`
 
   return (
     <section className="w-full bg-[#f7fff2] px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
-
       <div className="mx-auto max-w-[1400px]">
 
         {/* SECTION HEADING */}
         <div className="mb-10 text-center">
-          <span className="text-sm font-bold uppercase tracking-[3px]  text-[#053279] ">
+          <span className="text-sm font-bold uppercase tracking-[3px] text-[#053279]">
             Get In Touch
           </span>
 
@@ -123,13 +133,10 @@ Service: ${formData.service}`
             Contact Us
             <span className="text-[#FBBD23]">.</span>
           </h2>
-
-          
         </div>
 
         {/* CONTACT INFORMATION CARDS */}
         <div className="mb-12 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-
           {contactCards.map((card, index) => {
             const Icon = card.icon;
 
@@ -138,7 +145,6 @@ Service: ${formData.service}`
                 key={index}
                 className="group flex h-full flex-col rounded-xl border border-[#053279]/10 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#FBBD23] hover:shadow-lg sm:p-7"
               >
-
                 <div className="mb-5 flex items-center justify-between">
                   <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#053279] text-[#FBBD23] transition-colors duration-300 group-hover:bg-[#FBBD23] group-hover:text-[#053279]">
                     <Icon size={26} />
@@ -174,21 +180,17 @@ Service: ${formData.service}`
                 </a>
 
                 <div className="mt-5 h-[3px] w-12 rounded-full bg-[#FBBD23] transition-all duration-300 group-hover:w-full" />
-
               </div>
             );
           })}
-
         </div>
 
-        {/* CONTACT FORM + MAP BIG BOX */}
+        {/* CONTACT FORM + MAP */}
         <div className="overflow-hidden rounded-2xl border border-[#053279]/10 bg-white shadow-[0_10px_40px_rgba(5,50,121,0.07)]">
-
           <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr]">
 
             {/* LEFT - ENQUIRY FORM */}
             <div className="p-6 sm:p-9 lg:p-11">
-
               <div className="mb-8">
                 <span className="text-xs font-bold uppercase tracking-[3px] text-[#b98200]">
                   Send An Enquiry
@@ -204,10 +206,9 @@ Service: ${formData.service}`
               </div>
 
               <form onSubmit={handleSubmit} noValidate>
-
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
 
-                  {/* Name */}
+                  {/* NAME */}
                   <div>
                     <input
                       type="text"
@@ -218,11 +219,13 @@ Service: ${formData.service}`
                       className={inputClass}
                     />
                     {errors.name && (
-                      <p className="mt-1 text-xs text-red-600">{errors.name}</p>
+                      <p className="mt-1 text-xs text-red-600">
+                        {errors.name}
+                      </p>
                     )}
                   </div>
 
-                  {/* Email */}
+                  {/* EMAIL */}
                   <div>
                     <input
                       type="email"
@@ -233,11 +236,13 @@ Service: ${formData.service}`
                       className={inputClass}
                     />
                     {errors.email && (
-                      <p className="mt-1 text-xs text-red-600">{errors.email}</p>
+                      <p className="mt-1 text-xs text-red-600">
+                        {errors.email}
+                      </p>
                     )}
                   </div>
 
-                  {/* Phone */}
+                  {/* PHONE */}
                   <div>
                     <input
                       type="tel"
@@ -248,11 +253,13 @@ Service: ${formData.service}`
                       className={inputClass}
                     />
                     {errors.phone && (
-                      <p className="mt-1 text-xs text-red-600">{errors.phone}</p>
+                      <p className="mt-1 text-xs text-red-600">
+                        {errors.phone}
+                      </p>
                     )}
                   </div>
 
-                  {/* Date */}
+                  {/* DATE */}
                   <div>
                     <input
                       type="date"
@@ -264,12 +271,10 @@ Service: ${formData.service}`
                       aria-label="Date of Visit"
                     />
                   </div>
-
                 </div>
 
-                {/* Service */}
+                {/* SERVICE */}
                 <div className="relative mt-5">
-
                   <select
                     name="service"
                     value={formData.service}
@@ -292,10 +297,9 @@ Service: ${formData.service}`
                       {errors.service}
                     </p>
                   )}
-
                 </div>
 
-                {/* Submit Button */}
+                {/* SUBMIT BUTTON */}
                 <button
                   type="submit"
                   className="mt-7 inline-flex items-center justify-center gap-3 rounded-full bg-[#053279] px-9 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[#FBBD23] hover:text-[#053279]"
@@ -303,17 +307,16 @@ Service: ${formData.service}`
                   Submit Enquiry
                   <Send size={17} />
                 </button>
-
               </form>
-
             </div>
 
             {/* RIGHT - GOOGLE MAP */}
             <div className="relative min-h-[350px] bg-gray-100 lg:min-h-full">
-
               <iframe
                 title="Bhoomatha Group Office Location"
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(mapAddress)}&z=15&output=embed`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                  mapAddress
+                )}&z=15&output=embed`}
                 width="100%"
                 height="100%"
                 style={{
@@ -326,11 +329,9 @@ Service: ${formData.service}`
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
               />
-
             </div>
 
           </div>
-
         </div>
 
       </div>
@@ -339,4 +340,3 @@ Service: ${formData.service}`
 };
 
 export default ContactUs;
-

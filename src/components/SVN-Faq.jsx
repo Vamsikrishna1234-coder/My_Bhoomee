@@ -25,8 +25,10 @@ const faqs = [
   },
 ];
 
+import img1 from "../assets/images/homepage bhoomatha.webp";
+
 const ProjectExperience = ({
-  image = "../src/assets/images/homepage bhoomatha.webp",
+  
 }) => {
   const [activeFaq, setActiveFaq] = useState(0);
   const [formData, setFormData] = useState({
@@ -123,7 +125,7 @@ const ProjectExperience = ({
         {/* Main Project Image */}
         <div className="group relative h-[280px] w-full overflow-hidden rounded-xl sm:h-[400px] lg:h-[770px]">
           <img
-            src={image}
+            src={img1}
             alt="Bhoomatha Project Experience"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
           />

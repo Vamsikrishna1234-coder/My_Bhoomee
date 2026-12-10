@@ -1,6 +1,7 @@
 
 import React from "react";
 import { MapPin, ExternalLink, QrCode } from "lucide-react";
+import barcodeimg from "../assets/images/cmr-gold/cmr-barcode.png"
 
 const ProjectFeatures = () => {
   // Replace this with your actual project location
@@ -55,6 +56,7 @@ const ProjectFeatures = () => {
     },
   ];
 
+
   return (
     <div className="w-full bg-white">
 
@@ -90,7 +92,7 @@ const ProjectFeatures = () => {
 
               <div className="flex justify-center">
                 <img
-                  src={qrImage}
+                  src={barcodeimg}
                   alt="Scan QR code to know about the project"
                   className="w-52 h-52 sm:w-60 sm:h-60 object-contain"
                 />

@@ -1,21 +1,24 @@
 
 import React from "react";
+import img1 from "../assets/images/vision.jpg";
+import img2 from "../assets/images/mission.jpg";
+import img3 from "../assets/images/values.jpg";
 
 const VisionMission = () => {
   const images = [
     {
       id: 1,
-      src: "/src/assets/images/vision.jpg",
+      src: img1,
       alt: "Vision",
     },
     {
       id: 2,
-      src: "/src/assets/images/mission.jpg",
+      src: img2,
       alt: "Mission",
     },
     {
       id: 3,
-      src: "/src/assets/images/values.jpg",
+      src: img3,
       alt: "Values",
     },
   ];

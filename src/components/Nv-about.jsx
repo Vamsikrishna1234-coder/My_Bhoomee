@@ -39,6 +39,7 @@ const galleryImages = [
     alt: "Premium property",
   },
 ];
+import img1 from "../assets/images/NatureV.jpeg";
 
 const NatureValley = () => {
   return (
@@ -98,7 +99,7 @@ const NatureValley = () => {
             <div className="relative overflow-hidden rounded-2xl shadow-xl">
 
               <img
-                src="/src/assets/images/NatureV.jpeg"
+                src={img1}
                 alt="The Nature Valley Bay"
                 className="h-[300px] w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-[400px] lg:h-[520px]"
               />
