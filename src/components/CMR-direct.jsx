@@ -10,7 +10,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 // Import CMR Gold Fields QR code image
-import ProjectQR from "../assets/images/cmr-gold/cmr-barcode.png";
+import ProjectQR from "../assets/images/cmr-gold.png";
 
 const CMRGoldFieldsLocation = () => {
   // Replace with your actual deployed CMR Gold Fields website URL

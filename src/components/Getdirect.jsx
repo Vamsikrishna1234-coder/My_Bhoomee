@@ -10,7 +10,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 
 // Import your static QR code image
-import ProjectQR from "../assets/images/svn-swapnlok/svn-barcode.png";
+import ProjectQR from "../assets/images/svn-qr.png"; // Replace with the actual path to your QR code image
 
 const SVNSwapnlokLocation = () => {
 

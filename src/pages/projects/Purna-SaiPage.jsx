@@ -7,36 +7,37 @@ import PurnaSaiFeatures from "../../components/Purnasai-features";
 import PurnaSaiFaq from "../../components/Purnasai-faq";
 import PurnaSaiGallery from "../../components/Purnasai-Gallery";
 import OngoingProjects from "../../components/OngoingProjects";
+import video1 from "../../assets/videos/home animation.mp4";
 
 const PurnaSaiPage = () => {
   return (
     <>
       {/* ================= HERO SECTION ================= */}
-      <section className="relative w-full h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative w-full h-[55vh] min-h-[300px] sm:h-[65vh] sm:min-h-[380px] md:h-[70vh] lg:h-[80vh] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
 
+        {/* Background Video */}
         <video
           autoPlay
           muted
           loop
           playsInline
-          className="absolute inset-0 w-full h-full object-cover"
+          preload="auto"
+          className="absolute inset-0 w-full h-full object-cover object-center"
         >
-          <source
-            src="../src/assets/videos/bhoomatha vc.mp4"
-            type="video/mp4"
-          />
+          <source src={video1} type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 bg-black/40"></div>
 
         {/* Hero Text */}
-        <div className="relative text-center px-6">
-          <h1 className="text-white text-4xl md:text-5xl lg:text-6xl font-bold">
+        <div className="relative z-10 text-center px-4 sm:px-6 w-full">
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
             Purna Sai Township
           </h1>
         </div>
+
       </section>
 
       {/* ================= ABOUT PURNA SAI ================= */}

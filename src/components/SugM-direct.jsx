@@ -1,7 +1,7 @@
 
 import React from "react";
 import { MapPin, ExternalLink, QrCode } from "lucide-react";
-import barcodeimg from "../assets/images/cmr-gold/cmr-barcode.png"
+import barcodeimg from "../assets/images/suga-meadow.png";
 
 const ProjectFeatures = () => {
   // Replace this with your actual project location

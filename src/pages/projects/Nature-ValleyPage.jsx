@@ -12,25 +12,23 @@ const NatureValleyPage = () => {
   return (
     <>
       {/* ================= HERO SECTION ================= */}
-      <section className="relative w-full h-[75vh] flex items-center justify-center">
+      <section className="relative w-full h-[55vh] min-h-[300px] sm:h-[65vh] sm:min-h-[380px] md:h-[70vh] lg:h-[80vh] lg:min-h-[500px] flex items-center justify-center overflow-hidden">
 
+      {/* Hero Image */}
+      <img
+        src={Banner1}
+        alt="Nature Valley Banner"
+        className="absolute inset-0 w-full h-full object-cover object-center"
+      />
 
-        {/* Hero Image */}
-        <img
-          src={Banner1}
-          alt="Nature Valley Banner"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
+      {/* Hero Text */}
+      <div className="relative z-10 text-center px-4 sm:px-6 w-full">
+        <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight drop-shadow-lg">
+          Nature Valley Villa Plots
+        </h1>
+      </div>
 
-        
-
-        <div className="relative text-center px-6">
-          <h1 className="text-white text-4xl lg:text-6xl font-bold drop-shadow-lg">
-            Nature Valley Villa Plots
-          </h1>
-          
-        </div>
-      </section>
+    </section>
 
       
 

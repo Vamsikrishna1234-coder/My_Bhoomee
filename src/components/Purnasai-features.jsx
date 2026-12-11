@@ -1,14 +1,13 @@
 
 import React from "react";
 import { MapPin, ArrowUpRight } from "lucide-react";
+import qrcode from "../assets/images/purna-sai.png"; // Replace with the actual path to your QR code image
 
 const PurnaSaiFeatures = () => {
   const locationUrl =
     "https://www.google.com/maps/search/?api=1&query=Purna+Sai+Township+Bhoomatha+Group+Pekuru+Maddi+Andhra+Pradesh+531219";
 
-  const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(
-    locationUrl
-  )}`;
+  const qrCodeUrl = ``;
 
   // ================= FEATURES DATA =================
   const features = [
@@ -112,7 +111,7 @@ By implementing 40 ft. BT roads, Bhoomatha Group has ensured that Purna Sai Town
                 rel="noopener noreferrer"
               >
                 <img
-                  src={qrCodeUrl}
+                  src={qrcode}
                   alt="Purna Sai Township Location QR Code"
                   className="w-56 h-56 object-contain"
                 />
